@@ -1,0 +1,45 @@
+{
+  "title": "Applications Optimized Tunable Metamaterials for Adaptive Terahertz and Microwave Applications Using Quantum Machine Learning",
+  "experimental_setup": {
+    "material_selection": {
+      "reconfigurable_metamaterial_type": [
+        "Split-ring resonators (SRRs)",
+        "Frequency-selective surfaces (FSS)"
+      ],
+      "substrate_material": "Rogers RT/duroid 5880",
+      "relative_permittivity": 2.2
+    },
+    "fabrication_process": {
+      "technique_used": [
+        "Lithographic patterning",
+        "3D printing",
+        "Chemical etching"
+      ],
+      "etching_depth_um": 50,
+      "resolution_um": 10
+    },
+    "testing_environment": {
+      "measurement_chamber": "Anechoic chamber",
+      "internal_dimensions": "3m x 3m x 3m",
+      "purpose": "Controlled electromagnetic measurements"
+    },
+    "measurement_device": {
+      "equipment": "Vector Network Analyzer (VNA)",
+      "model": "Keysight N5242A",
+      "frequency_range": "10 MHz - 50 GHz",
+      "dynamic_range_db": 140
+    },
+    "computational_hardware": {
+      "processing_unit": "High-performance computing cluster",
+      "gpu_model": "NVIDIA A100",
+      "gpu_memory": "80GB VRAM",
+      "cpu_model": "Intel Xeon Gold 6226R",
+      "ram": "128GB"
+    },
+    "software_used": {
+      "simulation_tools": "CST Microwave Studio",
+      "programming_languages": "Python 3.9",
+      "ai_libraries": "TensorFlow 2.9"
+    }
+  }
+}
